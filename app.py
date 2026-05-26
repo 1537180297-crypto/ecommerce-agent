@@ -37,7 +37,7 @@ def parse_bailian_response(response_content):
 # 1. 页面基本配置
 st.set_page_config(page_title="跨境电商策略助手", page_icon="📊", layout="centered")
 st.title("📊 跨境电商智能助手")
-st.caption("基于《跨境电商省赛报告》知识库构建 | 支持数据查询与运营策略建议")
+st.caption("支持数据查询与运营策略建议")
 
 load_dotenv()
 api_key = os.getenv("DASHSCOPE_API_KEY")
